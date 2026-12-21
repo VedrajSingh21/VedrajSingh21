@@ -25,6 +25,7 @@ I turn ideas into useful digital products by combining software development, AI,
 - 💻 Building web applications and AI-powered products.
 - 🧩 Interested in turning real-world problems into practical software.
 - 🎤 Organized **[Build The AI For YOU 2026](https://craftora.tech/hackathons/build-the-ai-for-you-2026/?tab=announcements)**, a student-led open innovation challenge.
+- 🌐 Explore my [Personal Portfolio](https://github.com/VedrajSingh21/Vedraj-Portfolio) to see more about my work and journey.
 - 🤝 Always open to learning, collaboration, and meaningful projects.
 
 ## 🛠️ Tech & Tools
@@ -55,15 +56,18 @@ I turn ideas into useful digital products by combining software development, AI,
 
 ## 🚀 Featured Projects
 
-A few projects I'm building and experimenting with:
+Here are eight projects from my development journey, in the order I'd like to showcase them:
 
-| Project | What it does |
-|:--|:--|
-| [**Workee**](https://github.com/VedrajSingh21/workee) | AI-powered Developer Intelligence CLI for understanding, reviewing, and improving software projects. |
-| [**RootShala AI**](https://github.com/VedrajSingh21/RootShala) | Educational ERP with AI-assisted administration, OCR document processing, and intelligent timetable generation. |
-| [**PlanPilot**](https://github.com/VedrajSingh21/PlanPilot) | GenAI event planner for budgets, timelines, guest lists, trade-offs, and vendor coordination. |
-| [**SwasthyaSetu**](https://github.com/VedrajSingh21/SwasthyaSetu) | Rural healthcare referral and follow-up coordination platform with offline-first workflows. |
-| [**OUTFYT**](https://github.com/VedrajSingh21/OUTFYT) | Conversational AI stylist with wardrobe management and personalized outfit planning. |
+| # | Project | Overview |
+|:--:|:--|:--|
+| 01 | [**Workee**](https://github.com/VedrajSingh21/workee) | AI-powered Developer Intelligence CLI for understanding, evaluating, testing, and improving software projects. |
+| 02 | [**RootShala**](https://github.com/VedrajSingh21/RootShala) | Educational ERP with AI-assisted administration, OCR document processing, and intelligent timetable generation. |
+| 03 | [**Yojana Saathi**](https://github.com/VedrajSingh21/Yojana-Saathi) | A project exploring access to government scheme information and services. |
+| 04 | [**DevData-01**](https://github.com/VedrajSingh21/devdata-01-synthetic-saas-dataset) | Reproducible synthetic relational SaaS dataset with interconnected business data across six domains. |
+| 05 | [**EMS – Employee Management System**](https://github.com/VedrajSingh21/Employee-management-system) | Role-based employee workspace for team management, task assignment, and progress tracking. |
+| 06 | [**OUTFYT**](https://github.com/VedrajSingh21/OUTFYT) | Conversational AI stylist with wardrobe management and personalized outfit planning. |
+| 07 | [**Orbital Journeys**](https://github.com/VedrajSingh21/Orbital-journeys) | A web experience built with Next.js. |
+| 08 | [**Apple Clone**](https://github.com/VedrajSingh21/Apple-clone) | Frontend recreation inspired by Apple's website and product presentation. |
 
 ## 📈 GitHub Activity
 
@@ -81,7 +85,8 @@ A few projects I'm building and experimenting with:
 
 - 💻 GitHub: [@VedrajSingh21](https://github.com/VedrajSingh21)
 - 🎓 Build The AI For YOU: [buildforai.vercel.app](https://craftora.tech/hackathons/build-the-ai-for-you-2026/?tab=announcements)
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/company/build-the-ai-for-you/)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/vedrajsingh/)
+- 🌐 Portfolio: [Explore my portfolio](https://github.com/VedrajSingh21/Vedraj-Portfolio)
 
 ---
 
