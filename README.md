@@ -12,7 +12,7 @@
 I turn ideas into useful digital products by combining software development, AI, and practical problem-solving.
 
 [![GitHub followers](https://img.shields.io/github/followers/VedrajSingh21?style=flat&logo=github&label=Followers)](https://github.com/VedrajSingh21)
-[![Profile views](https://komarev.com/ghpvc/?username=VedrajSingh21&style=flat&color=7C3AED)](https://github.com/VedrajSingh21)
+
 
 </div>
 
