@@ -7,9 +7,13 @@
 
 # Hey, I'm Vedraj Singh 👋
 
-### Student Developer · AI Enthusiast · Builder
+### Applied AI & Software Development · BCA Student · Builder
 
-I turn ideas into useful digital products by combining software development, AI, and practical problem-solving.
+**I tend to turn rabbit holes into repositories.**
+
+I build practical AI tools and software, from developer intelligence to education workflows and synthetic data.
+
+[**Explore my portfolio →**](https://www.vedraj.in/) · [**Connect on LinkedIn**](https://www.linkedin.com/in/vedrajsingh/)
 
 [![GitHub followers](https://img.shields.io/github/followers/VedrajSingh21?style=flat&logo=github&label=Followers)](https://github.com/VedrajSingh21)
 
@@ -56,17 +60,17 @@ I turn ideas into useful digital products by combining software development, AI,
 
 ## 🚀 Featured Projects
 
-Here are eight projects from my development journey, in the order I'd like to showcase them:
+A selection of my work, from AI engineering to software product development:
 
 | # | Project | Overview |
 |:--:|:--|:--|
-| 01 | [**Workee**](https://github.com/VedrajSingh21/workee) | AI-powered Developer Intelligence CLI for understanding, evaluating, testing, and improving software projects. |
-| 02 | [**RootShala**](https://github.com/VedrajSingh21/RootShala) | Educational ERP with AI-assisted administration, OCR document processing, and intelligent timetable generation. |
+| 01 | [**Workee**](https://github.com/VedrajSingh21/workee) | Developer intelligence CLI with code analysis, test generation, a permission-controlled AI CTO, and reproducible task packages. [Real CLI output](https://github.com/VedrajSingh21/workee#what-the-terminal-output-looks-like) |
+| 02 | [**RootShala**](https://github.com/VedrajSingh21/RootShala) | Education ERP prototype with Gemini-assisted administration, OCR, and constraint-based timetabling. [Live demo](https://root-shala.vercel.app) |
 | 03 | [**Yojana Saathi**](https://github.com/VedrajSingh21/Yojana-Saathi) | A project exploring access to government scheme information and services. |
-| 04 | [**DevData-01**](https://github.com/VedrajSingh21/devdata-01-synthetic-saas-dataset) | Reproducible synthetic relational SaaS dataset with interconnected business data across six domains. |
-| 05 | [**EMS – Employee Management System**](https://github.com/VedrajSingh21/Employee-management-system) | Role-based employee workspace for team management, task assignment, and progress tracking. |
-| 06 | [**OUTFYT**](https://github.com/VedrajSingh21/OUTFYT) | Conversational AI stylist with wardrobe management and personalized outfit planning. |
-| 07 | [**Orbital Journeys**](https://github.com/VedrajSingh21/Orbital-journeys) | A web experience built with Next.js. |
+| 04 | [**DevData-01**](https://github.com/VedrajSingh21/devdata-01-synthetic-saas-dataset) | Reproducible synthetic SaaS dataset with 19,800 records across six related domains. [Dataset on Kaggle](https://www.kaggle.com/datasets/vedrajsingh/devdata-01-synthetic-saas-dataset) |
+| 05 | [**EMS – Employee Management System**](https://github.com/VedrajSingh21/Employee-management-system) | Role-based React/Supabase demo for employee task assignment and status tracking. [Live demo](https://employee-management-system-theta-blue.vercel.app) |
+| 06 | [**OUTFYT**](https://github.com/VedrajSingh21/OUTFYT) | Conversational stylist prototype with wardrobe management, outfit generation, and optional LLM-powered chat. |
+| 07 | [**Orbital Journeys**](https://github.com/VedrajSingh21/orbital-journeys) | A web experience built with Next.js. |
 | 08 | [**Apple Clone**](https://github.com/VedrajSingh21/Apple-clone) | Frontend recreation inspired by Apple's website and product presentation. |
 
 ## 📈 GitHub Activity
@@ -84,7 +88,7 @@ Here are eight projects from my development journey, in the order I'd like to sh
 ## 🌐 Find Me Online
 
 - 💻 GitHub: [@VedrajSingh21](https://github.com/VedrajSingh21)
-- 🎓 Build The AI For YOU: [buildforai.vercel.app](https://craftora.tech/hackathons/build-the-ai-for-you-2026/?tab=announcements)
+- 🎓 Build The AI For YOU: [Official event website](https://buildforai.vercel.app/)
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/vedrajsingh/)
 - 🌐 Portfolio: [Vedraj Singh — Personal Portfolio](https://www.vedraj.in/)
 
