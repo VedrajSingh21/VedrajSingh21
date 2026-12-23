@@ -25,7 +25,7 @@ I turn ideas into useful digital products by combining software development, AI,
 - 💻 Building web applications and AI-powered products.
 - 🧩 Interested in turning real-world problems into practical software.
 - 🎤 Organized **[Build The AI For YOU 2026](https://craftora.tech/hackathons/build-the-ai-for-you-2026/?tab=announcements)**, a student-led open innovation challenge.
-- 🌐 Explore my [Personal Portfolio](https://github.com/VedrajSingh21/Vedraj-Portfolio) to see more about my work and journey.
+- 🌐 Explore my [Vedraj Singh — Personal Portfolio](https://www.vedraj.in/) to see more about my work and journey.
 - 🤝 Always open to learning, collaboration, and meaningful projects.
 
 ## 🛠️ Tech & Tools
@@ -86,7 +86,7 @@ Here are eight projects from my development journey, in the order I'd like to sh
 - 💻 GitHub: [@VedrajSingh21](https://github.com/VedrajSingh21)
 - 🎓 Build The AI For YOU: [buildforai.vercel.app](https://craftora.tech/hackathons/build-the-ai-for-you-2026/?tab=announcements)
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/vedrajsingh/)
-- 🌐 Portfolio: [Explore my portfolio](https://github.com/VedrajSingh21/Vedraj-Portfolio)
+- 🌐 Portfolio: [Vedraj Singh — Personal Portfolio](https://www.vedraj.in/)
 
 ---
 
